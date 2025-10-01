@@ -51,7 +51,7 @@ A modern web application built with Next.js 14 and React 19, leveraging Supabase
 
 ### 3. Payment Processing
 
-- Multiple payment provider support (Stripe, Paystack)
+- Multiple payment provider support (NOWPayments, Paystack)
 - Secure payment handling with PCI compliance
 - Support for both one-time and recurring payments
 - Payment confirmation and receipts
@@ -161,7 +161,6 @@ app/
 
 ### Payments
 
-- **Stripe:** International payments
 - **Paystack:** Local Nigerian payments
 - **NowPayments:** Cryptocurrency support
 
